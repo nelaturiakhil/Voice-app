@@ -1,0 +1,7 @@
+.env
+
+# Python environment folders (keeps your repo clean)
+venv/
+.venv/
+__pycache__/
+*.pyc

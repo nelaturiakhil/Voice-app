@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(.\\\\venv\\\\Scripts\\\\python.exe -c \"import groq; import pyaudio; import whisper; print\\('OK'\\)\")",
+      "PowerShell(.\\\\venv\\\\Scripts\\\\pip.exe install pyaudio openai-whisper)",
+      "PowerShell(.\\\\venv\\\\Scripts\\\\pip.exe install numpy)",
+      "PowerShell(.\\\\venv\\\\Scripts\\\\python.exe mic_to_llm.py)",
+      "PowerShell(.\\\\venv\\\\Scripts\\\\pip.exe install pygame cartesia)",
+      "PowerShell(.\\\\venv\\\\Scripts\\\\python.exe app.py)"
+    ]
+  }
+}

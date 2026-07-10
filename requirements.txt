@@ -1,0 +1,14 @@
+# Voice Assistant Dependencies
+# Core API clients
+groq
+cartesia
+
+# Audio recording and playback
+pyaudio
+pygame
+
+# Scientific computing (for audio processing)
+numpy
+
+# Environment variables
+python-dotenv
